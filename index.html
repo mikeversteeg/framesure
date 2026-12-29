@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>framesure: how many cameras can your PC handle?</title>
+<meta name="description" content="Free Windows tool that tests how many cameras your PC can handle without dropping a single frame.">
+<link rel="icon" href="framesure.ico">
+<style>
+  :root {
+    --orange: #F28D1E;   /* 242, 141, 30 */
+    --blue: #142850;     /* 20, 40, 80 */
+    --grey: #5A6478;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    color: var(--blue);
+    background: #fff;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  .band { height: 8px; background: var(--orange); }
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 64px 24px 48px;
+    text-align: center;
+  }
+  .logo { width: 96px; height: 96px; }
+  h1 {
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin: 12px 0 8px;
+  }
+  .lead { font-size: 22px; margin: 0 0 32px; }
+  .download {
+    display: inline-block;
+    background: var(--orange);
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 14px 40px;
+    border-radius: 6px;
+  }
+  .download:hover, .download:focus { background: #D97A12; }
+  .facts { color: var(--grey); font-size: 15px; margin: 12px 0 48px; }
+  .how {
+    text-align: left;
+    border-top: 1px solid #E3E6EC;
+    padding-top: 32px;
+    font-size: 17px;
+  }
+  .how h2 { font-size: 20px; margin: 0 0 12px; }
+  .how ol { margin: 0; padding-left: 22px; }
+  .how li { margin-bottom: 8px; }
+  .ask { margin: 24px 0 0; }
+  .ask a {
+    color: var(--blue);
+    font-weight: 600;
+    text-decoration-color: var(--orange);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+  footer {
+    color: var(--grey);
+    font-size: 14px;
+    text-align: center;
+    padding: 24px;
+  }
+</style>
+</head>
+<body>
+<div class="band"></div>
+<main>
+  <img class="logo" src="framesure.ico" alt="">
+  <h1>framesure</h1>
+  <p class="lead">Find out how many cameras your PC can handle without dropping a single frame.</p>
+
+  <a class="download"
+     href="https://github.com/mikeversteeg/framesure/releases/latest/download/SetupFramesure.exe">
+     Download</a>
+  <p class="facts">Free &middot; Windows &middot; signed installer</p>
+
+  <section class="how">
+    <h2>How it works</h2>
+    <ol>
+      <li>Install and start framesure.</li>
+      <li>Let it run. The test takes 20 minutes to an hour, until your PC is warm.</li>
+      <li>Framesure tells you how many cameras your PC can really handle.</li>
+    </ol>
+    <p class="ask">Questions, or interested in beta testing?
+      <a href="https://github.com/mikeversteeg/framesure/discussions">Ask here.</a></p>
+  </section>
+</main>
+<footer>&copy; 2026 CombiTech &middot; Free to use, no support offered.</footer>
+</body>
+</html>
